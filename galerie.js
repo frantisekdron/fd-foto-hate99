@@ -32,7 +32,8 @@ function message(text, error = false) {
 async function photo(file) {
   if (!cache.has(file)) {
     const request = (async () => {
-      const response = await fetch('media/' + encodeURIComponent(file));
+      const linksFile = file.startsWith('client-links-');
+      const response = await fetch('media/' + encodeURIComponent(file) + (linksFile ? '?v=3' : ''), linksFile ? { cache: 'no-cache' } : undefined);
       if (!response.ok) throw Error('Soubor se nepodařilo načíst.');
       const bytes = new Uint8Array(await response.arrayBuffer());
       const clear = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.subarray(0, 12), additionalData: encoder.encode(file) }, mediaKey, bytes.subarray(12));
