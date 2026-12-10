@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#faf9f7">
+  <title>Fotografie · Schválení</title>
+  <link rel="stylesheet" href="galerie.css">
+  <script src="config.js"></script>
+  <script src="galerie.js" type="module"></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap mast-inner"><img class="brand" src="dvorak.png" alt="Petr Dvořák – realitní makléř"><span class="mast-note">FD Studio &nbsp; / &nbsp; Klientská galerie</span></div></header>
+  <main class="wrap">
+    <div class="title-row"><div><p class="location">Rodinný dům · Skuhrov pod Brdy</p><h1>Hatě 99</h1><p class="intro">Výběr fotografií ke schválení</p></div><p class="review-progress" id="progress" hidden></p></div>
+    <p id="access" role="status">Načítám fotografie…</p>
+    <nav class="gallery-nav" id="gallery-nav" aria-label="Fotografie" hidden>
+      <div class="section-switch" role="group" aria-label="Sekce galerie"><button type="button" class="section-tab" data-section="sreality">Výběr pro Sreality <b>30</b></button><button type="button" class="section-tab" data-section="dalsi">Další fotografie <b>32</b></button><button type="button" class="section-tab" data-section="grafika">Grafika <b>4</b></button></div>
+      <div class="section-info"><p id="section-info"></p><button id="gridtoggle" aria-pressed="false" type="button">Zobrazit mřížku</button></div><div class="thumbnails" id="thumbnails"></div>
+    </nav>
+    <div class="layout" id="workspace" hidden>
+      <section class="comparison" aria-label="Porovnání fotografie">
+        <div class="photo-heading"><div><h2 id="photo-title"></h2><p id="photo-number"></p></div><div class="photo-arrows"><button type="button" id="previous" aria-label="Předchozí fotka">‹</button><button type="button" id="next" aria-label="Další fotka">›</button></div></div>
+        <div class="figure" id="figure" aria-busy="false">
+          <img id="after" alt="Fotografie po úpravě" draggable="false">
+          <img id="before" alt="Fotografie před úpravou" draggable="false">
+          <span class="tag left" id="leftTag">Před</span><span class="tag right" id="rightTag">Po</span>
+          <div class="divider" id="divider" aria-hidden="true"><span class="handle"><i></i><i></i></span></div>
+          <input type="range" id="split" min="0" max="100" value="50" aria-label="Podíl původní fotografie" aria-describedby="compare-help">
+          <button type="button" id="pick" hidden aria-label="Vybrat bod na fotografii"></button>
+          <div id="markers" class="markers" aria-hidden="true"></div>
+        </div>
+        <div class="caption"><button id="compare" type="button" class="text-action" hidden>Porovnat před a po</button><p id="compare-help"></p><label id="version-box"><span id="version"></span><select id="versions" aria-label="Zobrazit verzi" hidden></select></label><button id="master" class="text-action" type="button" hidden>Plné rozlišení ↓</button><a id="download" class="download" hidden>Stáhnout JPG <span aria-hidden="true">↓</span></a></div>
+      </section>
+      <aside>
+        <h2>Schválení a připomínky</h2>
+        <div class="approval"><button type="button" id="approve" class="approve" disabled><span id="approve-label">OK · Schválit fotku</span><span aria-hidden="true">✓</span></button><button type="button" id="unapprove" class="text-action" hidden>Zrušit schválení</button></div>
+        <form id="form">
+          <div class="point-row"><button class="text-action" type="button" id="point"><span aria-hidden="true">⌖</span> <span id="point-label">Přidat bod do fotky</span></button></div>
+          <div id="point-drafts" class="point-drafts"></div>
+          <label for="text">Připomínka k celé fotce</label>
+          <textarea id="text" rows="3" maxlength="1600" placeholder="Co byste chtěl změnit?"></textarea>
+          <button type="submit" class="primary" id="submit"><span id="submit-label">Odeslat připomínku</span><span aria-hidden="true">↗</span></button>
+          <p class="feedback" id="notice" role="status" aria-live="polite"></p>
+        </form>
+        <div class="history"><h3>Historie této fotky</h3><div id="notes"><p>Načítám…</p></div><button type="button" class="text-action" id="retry" hidden>Načíst znovu</button></div>
+      </aside>
+      <section id="batch" class="batch"><div><p class="eyebrow">Výběr pro Sreality</p><h2>30 fotografií do inzerátu</h2><p>JPG jsou očíslované v pořadí galerie. První snímek je titulní.</p></div><div class="batch-actions"><button type="button" id="zip">Stáhnout 30 JPG v ZIPu ↓</button><button type="button" id="accept-set">Schválit celý výběr</button></div><p id="batch-status" role="status" aria-live="polite"></p></section>
+    </div>
+  </main>
+</body></html>

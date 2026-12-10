@@ -1,0 +1,1259 @@
+{
+  "defaultPhoto": "394",
+  "photos": [
+    {
+      "id": "394",
+      "position": 1,
+      "title": "Dům ze zahrady",
+      "section": "sreality",
+      "filename": "01_Dum-ze-zahrady_394.jpg",
+      "master": "394-zdroj.bin",
+      "masterName": "02_P1196394.jpg",
+      "compare": true,
+      "before": "394-pred.bin",
+      "thumbnail": "394-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "394-v1.bin",
+          "download": "394-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "283",
+      "position": 2,
+      "title": "Obývací pokoj s kachlovým krbem",
+      "section": "sreality",
+      "filename": "02_Obyvaci-pokoj-s-kachlovym-krbem_283.jpg",
+      "master": "283-zdroj.bin",
+      "masterName": "P1196283.jpg",
+      "compare": false,
+      "before": "283-v1.bin",
+      "thumbnail": "283-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "283-v1.bin",
+          "download": "283-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "277",
+      "position": 3,
+      "title": "Kuchyň v přízemí",
+      "section": "sreality",
+      "filename": "03_Kuchyn-v-prizemi_277.jpg",
+      "master": "277-zdroj.bin",
+      "masterName": "P1196277.jpg",
+      "compare": false,
+      "before": "277-v1.bin",
+      "thumbnail": "277-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "277-v1.bin",
+          "download": "277-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "514",
+      "position": 4,
+      "title": "Dům s fotovoltaikou",
+      "section": "sreality",
+      "filename": "04_Dum-s-fotovoltaikou_514.jpg",
+      "master": "514-zdroj.bin",
+      "masterName": "20_DJI_20261202112351_0514_D.jpg",
+      "compare": true,
+      "before": "514-pred.bin",
+      "thumbnail": "514-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "514-v1.bin",
+          "download": "514-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "290",
+      "position": 5,
+      "title": "Obývací pokoj v přízemí",
+      "section": "sreality",
+      "filename": "05_Obyvaci-pokoj-v-prizemi_290.jpg",
+      "master": "290-zdroj.bin",
+      "masterName": "P1196290.jpg",
+      "compare": false,
+      "before": "290-v1.bin",
+      "thumbnail": "290-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "290-v1.bin",
+          "download": "290-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "262",
+      "position": 6,
+      "title": "Jídelní kout v přízemí",
+      "section": "sreality",
+      "filename": "06_Jidelni-kout-v-prizemi_262.jpg",
+      "master": "262-zdroj.bin",
+      "masterName": "P1196262.jpg",
+      "compare": false,
+      "before": "262-v1.bin",
+      "thumbnail": "262-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "262-v1.bin",
+          "download": "262-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "317",
+      "position": 7,
+      "title": "Ložnice v přízemí",
+      "section": "sreality",
+      "filename": "07_Loznice-v-prizemi_317.jpg",
+      "master": "317-zdroj.bin",
+      "masterName": "P1196317.jpg",
+      "compare": false,
+      "before": "317-v1.bin",
+      "thumbnail": "317-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "317-v1.bin",
+          "download": "317-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "343",
+      "position": 8,
+      "title": "Pracovna s výhledem",
+      "section": "sreality",
+      "filename": "08_Pracovna-s-vyhledem_343.jpg",
+      "master": "343-zdroj.bin",
+      "masterName": "P1196343.jpg",
+      "compare": false,
+      "before": "343-v1.bin",
+      "thumbnail": "343-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "343-v1.bin",
+          "download": "343-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "309",
+      "position": 9,
+      "title": "Koupelna v přízemí",
+      "section": "sreality",
+      "filename": "09_Koupelna-v-prizemi_309.jpg",
+      "master": "309-zdroj.bin",
+      "masterName": "P1196309.jpg",
+      "compare": false,
+      "before": "309-v1.bin",
+      "thumbnail": "309-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "309-v1.bin",
+          "download": "309-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "261",
+      "position": 10,
+      "title": "Schodiště do patra",
+      "section": "sreality",
+      "filename": "10_Schodiste-do-patra_261.jpg",
+      "master": "261-zdroj.bin",
+      "masterName": "P1196261.jpg",
+      "compare": false,
+      "before": "261-v1.bin",
+      "thumbnail": "261-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "261-v1.bin",
+          "download": "261-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "233",
+      "position": 11,
+      "title": "Obývací pokoj v podkroví",
+      "section": "sreality",
+      "filename": "11_Obyvaci-pokoj-v-podkrovi_233.jpg",
+      "master": "233-zdroj.bin",
+      "masterName": "P1196233.jpg",
+      "compare": false,
+      "before": "233-v1.bin",
+      "thumbnail": "233-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "233-v1.bin",
+          "download": "233-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "215",
+      "position": 12,
+      "title": "Posezení u vikýře",
+      "section": "sreality",
+      "filename": "12_Posezeni-u-vikyre_215.jpg",
+      "master": "215-zdroj.bin",
+      "masterName": "P1196215.jpg",
+      "compare": false,
+      "before": "215-v1.bin",
+      "thumbnail": "215-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "215-v1.bin",
+          "download": "215-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "177",
+      "position": 13,
+      "title": "Podkrovní kuchyň",
+      "section": "sreality",
+      "filename": "13_Podkrovni-kuchyn_177.jpg",
+      "master": "177-zdroj.bin",
+      "masterName": "P1196177.jpg",
+      "compare": false,
+      "before": "177-v1.bin",
+      "thumbnail": "177-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "177-v1.bin",
+          "download": "177-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "163",
+      "position": 14,
+      "title": "Jídelní kout v podkroví",
+      "section": "sreality",
+      "filename": "14_Jidelni-kout-v-podkrovi_163.jpg",
+      "master": "163-zdroj.bin",
+      "masterName": "P1196163.jpg",
+      "compare": false,
+      "before": "163-v1.bin",
+      "thumbnail": "163-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "163-v1.bin",
+          "download": "163-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "145",
+      "position": 15,
+      "title": "Pokoj se střešními okny",
+      "section": "sreality",
+      "filename": "15_Pokoj-se-stresnimi-okny_145.jpg",
+      "master": "145-zdroj.bin",
+      "masterName": "P1196145.jpg",
+      "compare": false,
+      "before": "145-v1.bin",
+      "thumbnail": "145-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "145-v1.bin",
+          "download": "145-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "203",
+      "position": 16,
+      "title": "Ložnice v podkroví",
+      "section": "sreality",
+      "filename": "16_Loznice-v-podkrovi_203.jpg",
+      "master": "203-zdroj.bin",
+      "masterName": "P1196203.jpg",
+      "compare": false,
+      "before": "203-v1.bin",
+      "thumbnail": "203-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "203-v1.bin",
+          "download": "203-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "189",
+      "position": 17,
+      "title": "Vana v podkroví",
+      "section": "sreality",
+      "filename": "17_Vana-v-podkrovi_189.jpg",
+      "master": "189-zdroj.bin",
+      "masterName": "P1196189.jpg",
+      "compare": false,
+      "before": "189-v1.bin",
+      "thumbnail": "189-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "189-v1.bin",
+          "download": "189-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "201",
+      "position": 18,
+      "title": "Koupelna v patře",
+      "section": "sreality",
+      "filename": "18_Koupelna-v-patre_201.jpg",
+      "master": "201-zdroj.bin",
+      "masterName": "P1196201.jpg",
+      "compare": false,
+      "before": "201-v1.bin",
+      "thumbnail": "201-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "201-v1.bin",
+          "download": "201-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "142",
+      "position": 19,
+      "title": "Podesta v patře",
+      "section": "sreality",
+      "filename": "19_Podesta-v-patre_142.jpg",
+      "master": "142-zdroj.bin",
+      "masterName": "P1196142.jpg",
+      "compare": false,
+      "before": "142-v1.bin",
+      "thumbnail": "142-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "142-v1.bin",
+          "download": "142-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "374",
+      "position": 20,
+      "title": "Terasa a zahrada",
+      "section": "sreality",
+      "filename": "20_Terasa-a-zahrada_374.jpg",
+      "master": "374-zdroj.bin",
+      "masterName": "03_P1196374.jpg",
+      "compare": true,
+      "before": "374-pred.bin",
+      "thumbnail": "374-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "374-v1.bin",
+          "download": "374-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "389",
+      "position": 21,
+      "title": "Terasa směrem do zahrady",
+      "section": "sreality",
+      "filename": "21_Terasa-smerem-do-zahrady_389.jpg",
+      "master": "389-zdroj.bin",
+      "masterName": "05_P1196389.jpg",
+      "compare": true,
+      "before": "389-pred.bin",
+      "thumbnail": "389-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "389-v1.bin",
+          "download": "389-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "386",
+      "position": 22,
+      "title": "Terasa u domu",
+      "section": "sreality",
+      "filename": "22_Terasa-u-domu_386.jpg",
+      "master": "386-zdroj.bin",
+      "masterName": "15_P1196386.jpg",
+      "compare": true,
+      "before": "386-pred.bin",
+      "thumbnail": "386-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "386-v1.bin",
+          "download": "386-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "364",
+      "position": 23,
+      "title": "Dvůr se studnou",
+      "section": "sreality",
+      "filename": "23_Dvur-se-studnou_364.jpg",
+      "master": "364-zdroj.bin",
+      "masterName": "07_P1196364.jpg",
+      "compare": true,
+      "before": "364-pred.bin",
+      "thumbnail": "364-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "364-v1.bin",
+          "download": "364-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "381",
+      "position": 24,
+      "title": "Zahradní stavba",
+      "section": "sreality",
+      "filename": "24_Zahradni-stavba_381.jpg",
+      "master": "381-zdroj.bin",
+      "masterName": "06_P1196381.jpg",
+      "compare": true,
+      "before": "381-pred.bin",
+      "thumbnail": "381-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "381-v1.bin",
+          "download": "381-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "419",
+      "position": 25,
+      "title": "Boční zahrada",
+      "section": "sreality",
+      "filename": "25_Bocni-zahrada_419.jpg",
+      "master": "419-zdroj.bin",
+      "masterName": "16_P1196419.jpg",
+      "compare": true,
+      "before": "419-pred.bin",
+      "thumbnail": "419-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "419-v1.bin",
+          "download": "419-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "404",
+      "position": 26,
+      "title": "Vchod a garáž",
+      "section": "sreality",
+      "filename": "26_Vchod-a-garaz_404.jpg",
+      "master": "404-zdroj.bin",
+      "masterName": "19_P1196404.jpg",
+      "compare": true,
+      "before": "404-pred.bin",
+      "thumbnail": "404-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "404-v1.bin",
+          "download": "404-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "409",
+      "position": 27,
+      "title": "Příjezd ke garáži",
+      "section": "sreality",
+      "filename": "27_Prijezd-ke-garazi_409.jpg",
+      "master": "409-zdroj.bin",
+      "masterName": "08_P1196409.jpg",
+      "compare": true,
+      "before": "409-pred.bin",
+      "thumbnail": "409-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "409-v1.bin",
+          "download": "409-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "garage",
+      "position": 28,
+      "title": "Garáž",
+      "section": "sreality",
+      "filename": "28_Garaz_garage.jpg",
+      "master": "garage-zdroj.bin",
+      "masterName": "09_Garaz.jpg",
+      "compare": true,
+      "before": "garage-pred.bin",
+      "thumbnail": "garage-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "garage-v1.bin",
+          "download": "garage-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "tech2",
+      "position": 29,
+      "title": "Technická místnost · pohled 2",
+      "section": "sreality",
+      "filename": "29_Technicka-mistnost-pohled-2_tech2.jpg",
+      "master": "tech2-zdroj.bin",
+      "masterName": "10_Technicka_2.jpg",
+      "compare": true,
+      "before": "tech2-pred.bin",
+      "thumbnail": "tech2-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "tech2-v1.bin",
+          "download": "tech2-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "520",
+      "position": 30,
+      "title": "Pozemek z výšky",
+      "section": "sreality",
+      "filename": "30_Pozemek-z-vysky_520.jpg",
+      "master": "520-zdroj.bin",
+      "masterName": "04_DJI_20261202112737_0520_D.jpg",
+      "compare": true,
+      "before": "520-pred.bin",
+      "thumbnail": "520-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "520-v1.bin",
+          "download": "520-v1.bin"
+        }
+      ]
+    },
+    {
+      "id": "134",
+      "position": 1,
+      "title": "Horní chodba s prosklenými dveřmi",
+      "section": "dalsi",
+      "filename": "P1196134.jpg",
+      "master": null,
+      "masterName": "P1196134.jpg",
+      "compare": false,
+      "before": "134-v1.bin",
+      "thumbnail": "134-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "134-v1.bin",
+          "download": "134-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "150",
+      "position": 2,
+      "title": "Podkrovní pokoj od dveří",
+      "section": "dalsi",
+      "filename": "P1196150.jpg",
+      "master": null,
+      "masterName": "P1196150.jpg",
+      "compare": false,
+      "before": "150-v1.bin",
+      "thumbnail": "150-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "150-v1.bin",
+          "download": "150-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "157",
+      "position": 3,
+      "title": "Podkrovní pokoj se skříněmi",
+      "section": "dalsi",
+      "filename": "P1196157.jpg",
+      "master": null,
+      "masterName": "P1196157.jpg",
+      "compare": false,
+      "before": "157-v1.bin",
+      "thumbnail": "157-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "157-v1.bin",
+          "download": "157-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "158",
+      "position": 4,
+      "title": "Kuchyňský stůl v patře",
+      "section": "dalsi",
+      "filename": "P1196158.jpg",
+      "master": null,
+      "masterName": "P1196158.jpg",
+      "compare": false,
+      "before": "158-v1.bin",
+      "thumbnail": "158-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "158-v1.bin",
+          "download": "158-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "182",
+      "position": 5,
+      "title": "Průhled do obývacího pokoje",
+      "section": "dalsi",
+      "filename": "P1196182.jpg",
+      "master": null,
+      "masterName": "P1196182.jpg",
+      "compare": false,
+      "before": "182-v1.bin",
+      "thumbnail": "182-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "182-v1.bin",
+          "download": "182-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "186",
+      "position": 6,
+      "title": "Koupelna pod střešním oknem",
+      "section": "dalsi",
+      "filename": "P1196186.jpg",
+      "master": null,
+      "masterName": "P1196186.jpg",
+      "compare": false,
+      "before": "186-v1.bin",
+      "thumbnail": "186-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "186-v1.bin",
+          "download": "186-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "194",
+      "position": 7,
+      "title": "Sprcha a vana v patře",
+      "section": "dalsi",
+      "filename": "P1196194.jpg",
+      "master": null,
+      "masterName": "P1196194.jpg",
+      "compare": false,
+      "before": "194-v1.bin",
+      "thumbnail": "194-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "194-v1.bin",
+          "download": "194-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "223",
+      "position": 8,
+      "title": "Vstup do podkrovního obýváku",
+      "section": "dalsi",
+      "filename": "P1196223.jpg",
+      "master": null,
+      "masterName": "P1196223.jpg",
+      "compare": false,
+      "before": "223-v1.bin",
+      "thumbnail": "223-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "223-v1.bin",
+          "download": "223-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "245",
+      "position": 9,
+      "title": "Podkrovní obývák s křeslem",
+      "section": "dalsi",
+      "filename": "P1196245.jpg",
+      "master": null,
+      "masterName": "P1196245.jpg",
+      "compare": false,
+      "before": "245-v1.bin",
+      "thumbnail": "245-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "245-v1.bin",
+          "download": "245-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "252",
+      "position": 10,
+      "title": "Zádveří",
+      "section": "dalsi",
+      "filename": "P1196252.jpg",
+      "master": null,
+      "masterName": "P1196252.jpg",
+      "compare": false,
+      "before": "252-v1.bin",
+      "thumbnail": "252-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "252-v1.bin",
+          "download": "252-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "267",
+      "position": 11,
+      "title": "Průhled z kuchyně do obýváku",
+      "section": "dalsi",
+      "filename": "P1196267.jpg",
+      "master": null,
+      "masterName": "P1196267.jpg",
+      "compare": false,
+      "before": "267-v1.bin",
+      "thumbnail": "267-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "267-v1.bin",
+          "download": "267-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "272",
+      "position": 12,
+      "title": "Kuchyň s jídelním stolem",
+      "section": "dalsi",
+      "filename": "P1196272.jpg",
+      "master": null,
+      "masterName": "P1196272.jpg",
+      "compare": false,
+      "before": "272-v1.bin",
+      "thumbnail": "272-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "272-v1.bin",
+          "download": "272-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "296",
+      "position": 13,
+      "title": "Obývací pokoj od okna",
+      "section": "dalsi",
+      "filename": "P1196296.jpg",
+      "master": null,
+      "masterName": "P1196296.jpg",
+      "compare": false,
+      "before": "296-v1.bin",
+      "thumbnail": "296-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "296-v1.bin",
+          "download": "296-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "301",
+      "position": 14,
+      "title": "Vstupní hala se schodištěm",
+      "section": "dalsi",
+      "filename": "P1196301.jpg",
+      "master": null,
+      "masterName": "P1196301.jpg",
+      "compare": false,
+      "before": "301-v1.bin",
+      "thumbnail": "301-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "301-v1.bin",
+          "download": "301-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "306",
+      "position": 15,
+      "title": "Chodba v přízemí",
+      "section": "dalsi",
+      "filename": "P1196306.jpg",
+      "master": null,
+      "masterName": "P1196306.jpg",
+      "compare": false,
+      "before": "306-v1.bin",
+      "thumbnail": "306-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "306-v1.bin",
+          "download": "306-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "313",
+      "position": 16,
+      "title": "Vana v přízemí",
+      "section": "dalsi",
+      "filename": "P1196313.jpg",
+      "master": null,
+      "masterName": "P1196313.jpg",
+      "compare": false,
+      "before": "313-v1.bin",
+      "thumbnail": "313-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "313-v1.bin",
+          "download": "313-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "324",
+      "position": 17,
+      "title": "Ložnice od okna",
+      "section": "dalsi",
+      "filename": "P1196324.jpg",
+      "master": null,
+      "masterName": "P1196324.jpg",
+      "compare": false,
+      "before": "324-v1.bin",
+      "thumbnail": "324-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "324-v1.bin",
+          "download": "324-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "327",
+      "position": 18,
+      "title": "Dřevěné schodiště",
+      "section": "dalsi",
+      "filename": "P1196327.jpg",
+      "master": null,
+      "masterName": "P1196327.jpg",
+      "compare": false,
+      "before": "327-v1.bin",
+      "thumbnail": "327-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "327-v1.bin",
+          "download": "327-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "344",
+      "position": 19,
+      "title": "Pracovna s pohovkou",
+      "section": "dalsi",
+      "filename": "P1196344.jpg",
+      "master": null,
+      "masterName": "P1196344.jpg",
+      "compare": false,
+      "before": "344-v1.bin",
+      "thumbnail": "344-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "344-v1.bin",
+          "download": "344-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "351",
+      "position": 20,
+      "title": "Další pohled do pracovny",
+      "section": "dalsi",
+      "filename": "P1196351.jpg",
+      "master": null,
+      "masterName": "P1196351.jpg",
+      "compare": false,
+      "before": "351-v1.bin",
+      "thumbnail": "351-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "351-v1.bin",
+          "download": "351-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "510",
+      "position": 21,
+      "title": "Dům a krajina pod Brdy",
+      "section": "dalsi",
+      "filename": "01_DJI_20261202112207_0510_D.jpg",
+      "master": null,
+      "masterName": "01_DJI_20261202112207_0510_D.jpg",
+      "compare": true,
+      "before": "510-pred.bin",
+      "thumbnail": "510-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "510-v1.bin",
+          "download": "510-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "tech1",
+      "position": 22,
+      "title": "Technická místnost · pohled 1",
+      "section": "dalsi",
+      "filename": "11_Technicka_1.jpg",
+      "master": null,
+      "masterName": "11_Technicka_1.jpg",
+      "compare": true,
+      "before": "tech1-pred.bin",
+      "thumbnail": "tech1-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "tech1-v1.bin",
+          "download": "tech1-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "414",
+      "position": 23,
+      "title": "Příjezd a boční fasáda",
+      "section": "dalsi",
+      "filename": "12_P1196414.jpg",
+      "master": null,
+      "masterName": "12_P1196414.jpg",
+      "compare": true,
+      "before": "414-pred.bin",
+      "thumbnail": "414-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "414-v1.bin",
+          "download": "414-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "359",
+      "position": 24,
+      "title": "Průchod do zahrady",
+      "section": "dalsi",
+      "filename": "13_P1196359.jpg",
+      "master": null,
+      "masterName": "13_P1196359.jpg",
+      "compare": true,
+      "before": "359-pred.bin",
+      "thumbnail": "359-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "359-v1.bin",
+          "download": "359-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "369",
+      "position": 25,
+      "title": "Studna a dvůr",
+      "section": "dalsi",
+      "filename": "14_P1196369.jpg",
+      "master": null,
+      "masterName": "14_P1196369.jpg",
+      "compare": true,
+      "before": "369-pred.bin",
+      "thumbnail": "369-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "369-v1.bin",
+          "download": "369-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "354",
+      "position": 26,
+      "title": "Zahrada se stromy",
+      "section": "dalsi",
+      "filename": "17_P1196354.jpg",
+      "master": null,
+      "masterName": "17_P1196354.jpg",
+      "compare": true,
+      "before": "354-pred.bin",
+      "thumbnail": "354-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "354-v1.bin",
+          "download": "354-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "399",
+      "position": 27,
+      "title": "Vstup do domu",
+      "section": "dalsi",
+      "filename": "18_P1196399.jpg",
+      "master": null,
+      "masterName": "18_P1196399.jpg",
+      "compare": true,
+      "before": "399-pred.bin",
+      "thumbnail": "399-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "399-v1.bin",
+          "download": "399-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "512",
+      "position": 28,
+      "title": "Dům a obec",
+      "section": "dalsi",
+      "filename": "21_DJI_20261202112336_0512_D.jpg",
+      "master": null,
+      "masterName": "21_DJI_20261202112336_0512_D.jpg",
+      "compare": true,
+      "before": "512-pred.bin",
+      "thumbnail": "512-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "512-v1.bin",
+          "download": "512-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "513",
+      "position": 29,
+      "title": "Dům v sousedství",
+      "section": "dalsi",
+      "filename": "22_DJI_20261202112343_0513_D.jpg",
+      "master": null,
+      "masterName": "22_DJI_20261202112343_0513_D.jpg",
+      "compare": true,
+      "before": "513-pred.bin",
+      "thumbnail": "513-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "513-v1.bin",
+          "download": "513-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "507",
+      "position": 30,
+      "title": "Hatě z výšky",
+      "section": "dalsi",
+      "filename": "23_DJI_20261202112122_0507_D.jpg",
+      "master": null,
+      "masterName": "23_DJI_20261202112122_0507_D.jpg",
+      "compare": true,
+      "before": "507-pred.bin",
+      "thumbnail": "507-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "507-v1.bin",
+          "download": "507-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "517",
+      "position": 31,
+      "title": "Obec pod Brdy",
+      "section": "dalsi",
+      "filename": "24_DJI_20261202112614_0517_D.jpg",
+      "master": null,
+      "masterName": "24_DJI_20261202112614_0517_D.jpg",
+      "compare": true,
+      "before": "517-pred.bin",
+      "thumbnail": "517-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "517-v1.bin",
+          "download": "517-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "526",
+      "position": 32,
+      "title": "Hatě a okolní pole",
+      "section": "dalsi",
+      "filename": "25_DJI_20261202112932_0526_D.jpg",
+      "master": null,
+      "masterName": "25_DJI_20261202112932_0526_D.jpg",
+      "compare": true,
+      "before": "526-pred.bin",
+      "thumbnail": "526-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "526-v1.bin",
+          "download": "526-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "520-zakres",
+      "position": 1,
+      "title": "Pozemek · zákres",
+      "section": "grafika",
+      "filename": "520_Pozemek.jpg",
+      "master": null,
+      "masterName": "520_Pozemek.jpg",
+      "compare": false,
+      "before": "520-zakres-v1.bin",
+      "thumbnail": "520-zakres-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "520-zakres-v1.bin",
+          "download": "520-zakres-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "tech-schema",
+      "position": 2,
+      "title": "Technická místnost · popisky",
+      "section": "grafika",
+      "filename": "Technicka_2_Popisky.jpg",
+      "master": null,
+      "masterName": "Technicka_2_Popisky.jpg",
+      "compare": false,
+      "before": "tech-schema-v1.bin",
+      "thumbnail": "tech-schema-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "tech-schema-v1.bin",
+          "download": "tech-schema-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "510-pin",
+      "position": 3,
+      "title": "Dům · označení polohy",
+      "section": "grafika",
+      "filename": "510_Oznaceni_domu.jpg",
+      "master": null,
+      "masterName": "510_Oznaceni_domu.jpg",
+      "compare": false,
+      "before": "510-pin-v1.bin",
+      "thumbnail": "510-pin-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "510-pin-v1.bin",
+          "download": "510-pin-plne.bin"
+        }
+      ]
+    },
+    {
+      "id": "pinterest",
+      "position": 4,
+      "title": "Pinterest · svislý formát",
+      "section": "grafika",
+      "filename": "510_Pinterest.jpg",
+      "master": null,
+      "masterName": "510_Pinterest.jpg",
+      "compare": false,
+      "before": "pinterest-v1.bin",
+      "thumbnail": "pinterest-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "pinterest-v1.bin",
+          "download": "pinterest-plne.bin"
+        }
+      ]
+    }
+  ]
+}
