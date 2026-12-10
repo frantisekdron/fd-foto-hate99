@@ -7,15 +7,24 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#faf9f7">
   <title>Fotografie · Schválení</title>
-  <link rel="stylesheet" href="galerie.css">
+  <link rel="stylesheet" href="galerie.css?v=2">
   <script src="config.js"></script>
-  <script src="galerie.js" type="module"></script>
+  <script src="galerie.js?v=2" type="module"></script>
 </head>
 <body>
   <header class="mast"><div class="wrap mast-inner"><img class="brand" src="dvorak.png" alt="Petr Dvořák – realitní makléř"><span class="mast-note">FD Studio &nbsp; / &nbsp; Klientská galerie</span></div></header>
   <main class="wrap">
     <div class="title-row"><div><p class="location">Rodinný dům · Skuhrov pod Brdy</p><h1>Hatě 99</h1><p class="intro">Výběr fotografií ke schválení</p></div><p class="review-progress" id="progress" hidden></p></div>
     <p id="access" role="status">Načítám fotografie…</p>
+    <section class="tour-card" id="tour-card" aria-labelledby="tour-title" hidden>
+      <div class="tour-heading">
+        <button id="tour-preview" class="tour-preview" type="button" aria-label="Spustit virtuální prohlídku domu" aria-controls="tour-view" aria-expanded="false"><img id="tour-thumb" alt="Náhled 3D prohlídky domu Hatě 99"><span aria-hidden="true">▶</span></button>
+        <div class="tour-description"><p class="eyebrow">Matterport · 3D</p><h2 id="tour-title">Virtuální prohlídka domu</h2><button type="button" class="tour-start" id="tour-start" aria-controls="tour-view" aria-expanded="false">Spustit prohlídku</button></div>
+        <a id="tour-link" class="tour-open" target="_blank" rel="noopener noreferrer">Otevřít v nové kartě ↗</a>
+      </div>
+      <div id="tour-view" class="tour-view" hidden></div>
+    </section>
+    <a hidden id="full-transfer" class="tour-open transfer" target="_blank" rel="noopener noreferrer">Stáhnout kompletní fotosadu z MyAirBridge ↗</a>
     <nav class="gallery-nav" id="gallery-nav" aria-label="Fotografie" hidden>
       <div class="section-switch" role="group" aria-label="Sekce galerie"><button type="button" class="section-tab" data-section="sreality">Výběr pro Sreality <b>30</b></button><button type="button" class="section-tab" data-section="dalsi">Další fotografie <b>32</b></button><button type="button" class="section-tab" data-section="grafika">Grafika <b>4</b></button></div>
       <div class="section-info"><p id="section-info"></p><button id="gridtoggle" aria-pressed="false" type="button">Zobrazit mřížku</button></div><div class="thumbnails" id="thumbnails"></div>

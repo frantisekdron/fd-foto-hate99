@@ -36,7 +36,7 @@ async function photo(file) {
       if (!response.ok) throw Error('Soubor se nepodařilo načíst.');
       const bytes = new Uint8Array(await response.arrayBuffer());
       const clear = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.subarray(0, 12), additionalData: encoder.encode(file) }, mediaKey, bytes.subarray(12));
-      return URL.createObjectURL(new Blob([clear], { type: file.endsWith('.zip.bin') ? 'application/zip' : 'image/jpeg' }));
+      return URL.createObjectURL(new Blob([clear], { type: file.endsWith('.zip.bin') ? 'application/zip' : file.startsWith('client-links-') ? 'application/json' : 'image/jpeg' }));
     })();
     cache.set(file, request);
     request.catch(() => cache.delete(file));
@@ -582,6 +582,7 @@ async function start() {
     });
     const entry = manifest.photos.find(photo => photo.id === manifest.defaultPhoto);
     if (!await showSlide(entry)) throw Error();
+    loadClientLinks().catch(() => {});
     await loadNotes();
     window.addEventListener('focus', refresh);
     document.addEventListener('visibilitychange', refresh);
@@ -589,5 +590,37 @@ async function start() {
   } catch {
     el('access').textContent = 'Galerii se nepodařilo otevřít. Zkontrolujte celý odkaz a zkuste stránku znovu načíst.';
   }
+}
+async function loadClientLinks() {
+  const blobUrl = await photo('client-links-v1.bin');
+  const links = await (await fetch(blobUrl)).json();
+  const tour = new URL(links.tour);
+  if (tour.origin !== 'https://my.matterport.com' || tour.pathname !== '/show/' || !tour.searchParams.get('m')) return;
+  el('tour-link').href = tour.href;
+  if (links.transfer) {
+    const link = new URL(links.transfer);
+    if (link.protocol === 'https:') { el('full-transfer').href = link.href; el('full-transfer').hidden = false; }
+  }
+  const viewer = el('tour-view'), start = el('tour-start'), preview = el('tour-preview');
+  function toggle() {
+    const opening = viewer.hidden;
+    if (opening) {
+      const frame = document.createElement('iframe'), embed = new URL(tour);
+      embed.searchParams.set('play','1');
+      frame.title = 'Virtuální prohlídka domu Hatě 99 na Matterportu';
+      frame.allow = 'fullscreen; xr-spatial-tracking; autoplay'; frame.allowFullscreen = true;
+      frame.referrerPolicy = 'no-referrer'; frame.src = embed.href;
+      viewer.replaceChildren(frame);
+    } else { viewer.replaceChildren(); }
+    viewer.hidden = !opening;
+    start.textContent = opening ? 'Zavřít prohlídku' : 'Spustit prohlídku';
+    start.setAttribute('aria-expanded', String(opening));
+    preview.setAttribute('aria-expanded', String(opening));
+    preview.setAttribute('aria-label', opening ? 'Zavřít virtuální prohlídku domu' : 'Spustit virtuální prohlídku domu');
+    if(opening) viewer.scrollIntoView({block:'nearest'});
+  }
+  start.onclick = preview.onclick = toggle;
+  el('tour-card').hidden = false;
+  el('tour-thumb').src = await photo(links.thumb);
 }
 start();
