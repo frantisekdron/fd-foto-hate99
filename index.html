@@ -7,9 +7,9 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#faf9f7">
   <title>Fotografie · Schválení</title>
-  <link rel="stylesheet" href="galerie.css?v=5">
+  <link rel="stylesheet" href="galerie.css?v=6">
   <script src="config.js"></script>
-  <script src="galerie.js?v=5" type="module"></script>
+  <script src="galerie.js?v=6" type="module"></script>
 </head>
 <body>
   <header class="mast"><div class="wrap mast-inner"><img class="brand" src="dvorak.png" alt="Petr Dvořák – realitní makléř"><span class="mast-note">FD Studio &nbsp; / &nbsp; Klientská galerie</span></div></header>
@@ -69,7 +69,12 @@
     <section id="light-offer" class="light-offer" aria-labelledby="light-title" hidden>
       <div><h2 id="light-title">Slunečné světlo ve videu i na fotografiích</h2>
       <p>Na přání doladíme světlo v celém filmu a na 30 vybraných fotografiích. Cena za celý balíček je <strong>2 900 Kč bez DPH</strong>.</p></div>
-      <a class="tour-start" href="https://frantisekdron.cz/natocime-i-za-sediva/" target="_blank" rel="noopener noreferrer">Porovnat světlo před a po ↗</a>
+      <div class="light-player"><video id="light-demo" controls playsinline preload="none" width="1280" height="720"
+             poster="https://frantisekdron.cz/natocime-i-za-sediva/nahled.webp"
+             aria-label="Videoukázka úpravy světla před a po">
+        <source src="https://frantisekdron.cz/natocime-i-za-sediva/natocime-i-za-sediva-720p.mp4" type="video/mp4">
+      </video><button type="button" class="light-play" id="light-play" aria-controls="light-demo"><span aria-hidden="true">▶</span> Přehrát ukázku</button></div>
+      <a class="tour-start" href="https://frantisekdron.cz/natocime-i-za-sediva/" target="_blank" rel="noopener noreferrer">Další ukázky před a po na webu František Dron ↗</a>
     </section>
   </main>
 </body></html>

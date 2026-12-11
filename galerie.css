@@ -46,13 +46,18 @@ aside{border-top:2px solid var(--green);padding-top:16px}h2{font-size:1.37rem;le
 .film-download { max-width: 235px; }
 .film-download p { margin: 4px 0 0; color: var(--muted); font-size: .75rem; }
 #film-view { aspect-ratio: 16 / 9; }
-.light-offer { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-block: 26px 8px; padding: 18px 0; border-top: 1px solid var(--rule); }
+.light-offer { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); grid-template-areas: "video copy" "video link"; align-content: center; gap: 12px 24px; margin-block: 26px 8px; padding: 18px 0; border-top: 1px solid var(--rule); }
+.light-offer > div:first-child { grid-area: copy; align-self: end; }
+.light-player { grid-area: video; position: relative; }
+.light-player video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #252426; border-radius: 6px; }
+.light-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: .65rem 1rem; border: 1px solid white; border-radius: 2rem; background: #262628ed; color: white; font: inherit; font-weight: 650; white-space: nowrap; }
+.light-play span { margin-right: .25rem; }
 .light-offer h2 { margin: 0 0 6px; font-size: 1.15rem; }
 .light-offer p { margin: 0; max-width: 70ch; color: var(--muted); font-size: .88rem; }
-.light-offer a { flex-shrink: 0; }
+.light-offer a { grid-area: link; align-self: start; justify-self: start; }
 @media (max-width: 600px) {
   .section-switch { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .film-download { grid-column: 2; }
   .film-download p { font-size: .7rem; }
-  .light-offer { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .light-offer { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "video" "link"; gap: 10px; }
 }

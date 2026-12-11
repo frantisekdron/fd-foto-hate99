@@ -608,6 +608,20 @@ async function start() {
     el('access').textContent = 'Galerii se nepodařilo otevřít. Zkontrolujte celý odkaz a zkuste stránku znovu načíst.';
   }
 }
+const lightDemo = el('light-demo');
+const lightPlay = el('light-play');
+lightPlay.addEventListener('click', async () => {
+  try {
+    await lightDemo.play();
+    lightDemo.focus();
+  } catch {
+    lightPlay.hidden = true;
+    lightDemo.focus();
+  }
+});
+lightDemo.addEventListener('play', () => { lightPlay.hidden = true; });
+lightDemo.addEventListener('ended', () => { lightPlay.hidden = false; });
+
 async function loadFilm() {
   const file = await photo('client-links-film.bin');
   const film = await (await fetch(file)).json();
