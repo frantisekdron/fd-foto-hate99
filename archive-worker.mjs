@@ -1,4 +1,4 @@
-import { layout,archiveStream } from './archive-core.mjs';
+import { layout,archiveStream } from './archive-core.mjs?v=5';
 self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 const queue=new Map(),base=new URL(self.registration.scope);

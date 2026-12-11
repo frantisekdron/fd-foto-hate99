@@ -1485,6 +1485,124 @@
           "master": null
         }
       ]
+    },
+    {
+      "id": "viz-1",
+      "position": 1,
+      "title": "Jídelna v podkroví",
+      "section": "vizualizace",
+      "filename": "Vizualizace_01_jidelna_podkrovi.jpg",
+      "master": null,
+      "masterName": "Vizualizace_01_jidelna_podkrovi.jpg",
+      "compare": false,
+      "before": "viz-1-web.bin",
+      "thumbnail": "viz-1-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "viz-1-web.bin",
+          "download": "viz-1-original.bin"
+        }
+      ]
+    },
+    {
+      "id": "viz-2",
+      "position": 2,
+      "title": "Kuchyň v podkroví",
+      "section": "vizualizace",
+      "filename": "Vizualizace_02_kuchyn_podkrovi.jpg",
+      "master": null,
+      "masterName": "Vizualizace_02_kuchyn_podkrovi.jpg",
+      "compare": false,
+      "before": "viz-2-web.bin",
+      "thumbnail": "viz-2-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "viz-2-web.bin",
+          "download": "viz-2-original.bin"
+        }
+      ]
+    },
+    {
+      "id": "viz-3",
+      "position": 3,
+      "title": "Ložnice v podkroví",
+      "section": "vizualizace",
+      "filename": "Vizualizace_03_loznice_podkrovi.jpg",
+      "master": null,
+      "masterName": "Vizualizace_03_loznice_podkrovi.jpg",
+      "compare": false,
+      "before": "viz-3-web.bin",
+      "thumbnail": "viz-3-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "viz-3-web.bin",
+          "download": "viz-3-original.bin"
+        }
+      ]
+    },
+    {
+      "id": "viz-4",
+      "position": 4,
+      "title": "Koupelna v podkroví",
+      "section": "vizualizace",
+      "filename": "Vizualizace_04_koupelna_podkrovi.jpg",
+      "master": null,
+      "masterName": "Vizualizace_04_koupelna_podkrovi.jpg",
+      "compare": false,
+      "before": "viz-4-web.bin",
+      "thumbnail": "viz-4-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "viz-4-web.bin",
+          "download": "viz-4-original.bin"
+        }
+      ]
+    },
+    {
+      "id": "viz-5",
+      "position": 5,
+      "title": "Boční pohled na dům",
+      "section": "vizualizace",
+      "filename": "Vizualizace_05_exterier_bez_popelnic.jpg",
+      "master": null,
+      "masterName": "Vizualizace_05_exterier_bez_popelnic.jpg",
+      "compare": false,
+      "before": "viz-5-web.bin",
+      "thumbnail": "viz-5-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "viz-5-web.bin",
+          "download": "viz-5-original.bin"
+        }
+      ]
+    },
+    {
+      "id": "zakres-dron",
+      "position": 5,
+      "title": "Zákres pozemku · šikmý pohled z dronu",
+      "section": "grafika",
+      "filename": "Zakres_pozemku_dron.jpg",
+      "master": null,
+      "masterName": "Zakres_pozemku_dron.jpg",
+      "compare": false,
+      "before": "zakres-dron-web.bin",
+      "thumbnail": "zakres-dron-mini.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "zakres-dron-web.bin",
+          "download": "zakres-dron-original.bin"
+        }
+      ],
+      "previewDownload": {
+        "file": "zakres-dron-web.bin",
+        "name": "Zakres_pozemku_dron_nahled.jpg"
+      }
     }
   ]
 }

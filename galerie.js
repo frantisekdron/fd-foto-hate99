@@ -1,15 +1,15 @@
-import {layout,archiveStream} from './archive-core.mjs';
+import {layout,archiveStream} from './archive-core.mjs?v=5';
 const el = id => document.getElementById(id);
 const config = window.galleryConfig;
 const api = config.api;
-document.title = config.title + ' · Schválení fotografií';
+document.title = config.title + ' · Klientská galerie';
 
 const encoder = new TextEncoder();
 const secret = new URLSearchParams(location.hash.slice(1)).get('k') || '';
 const cache = new Map();
 const thumbnails = new Map();
-const groups = {sreality:'Výběr pro Sreality',dalsi:'Další fotografie',grafika:'Grafika'};
-const tips = {sreality:'Navržené pořadí inzerátu. První fotografie je titulní.',dalsi:'Další záběry k dispozici. Pokud chcete některý zařadit do inzerátu, napište to k fotce.',grafika:'Zákres pozemku, technické vybavení, označení domu a formát pro Pinterest.'};
+const groups = {sreality:'Výběr pro Sreality',dalsi:'Další fotografie',grafika:'Grafika',vizualizace:'Vizualizace'};
+const tips = {sreality:'Navržené pořadí inzerátu. První fotografie je titulní.',dalsi:'Další záběry k dispozici. Pokud chcete některý zařadit do inzerátu, napište to k fotce.',grafika:'Zákresy pozemku, technické vybavení, označení domu a formát pro Pinterest.',vizualizace:'Návrhy zařízení podkroví a pohled na exteriér domu.'};
 const inSection = () => manifest.photos.filter(x => x.section === active.section);
 let comparing=false; const priorByGroup={};
 const stateNames = { new: 'Přijato', done: 'Hotovo', question: 'K upřesnění', approved: 'Schváleno' };
@@ -396,6 +396,12 @@ el('form').addEventListener('submit', async event => {
 for(const tab of document.querySelectorAll('.section-tab')) tab.onclick=()=>{const group=tab.dataset.section;const entry=manifest.photos.find(x=>x.id===priorByGroup[group])||manifest.photos.find(x=>x.section===group);showSlide(entry)};
 el('gridtoggle').onclick=()=>{const open=el('thumbnails').classList.toggle('grid');el('gridtoggle').textContent=open?'Zobrazit pás náhledů':'Zobrazit mřížku';el('gridtoggle').setAttribute('aria-pressed',String(open));};
 async function saveFile(file,name) {const a=document.createElement('a');a.href=await photo(file);a.download=name;document.body.append(a);a.click();a.remove()}
+el('preview-download').onclick = async () => {
+  const preview = active?.previewDownload;
+  if (!preview) return;
+  try { await saveFile(preview.file, preview.name); }
+  catch { message('Náhled se nepodařilo stáhnout. Zkuste to znovu.', true); }
+};
 el('master').onclick=async()=>{try{await saveFile(active.versions.find(v=>v.revision===version)?.master || active.master,active.masterName)}catch{message('Plné JPG se nepodařilo stáhnout.',true)}};
 el('zip').onclick=async()=>{const b=el('zip');b.disabled=true;el('batch-status').textContent='Připravuji ZIP…';try{await saveFile('sreality-30-v2.zip.bin','Hate_99_Sreality_30_V2.zip');el('batch-status').textContent='Stahování ZIPu bylo zahájeno.'}catch{el('batch-status').textContent='ZIP se nepodařilo stáhnout. Zkuste to znovu.'}finally{b.disabled=false}};
 el('accept-set').onclick=async()=>{
@@ -498,6 +504,7 @@ async function showSlide(selection, number) {
     el('download').dataset.file = afterFile ? (entry.versions.find(v => v.revision === number).download || afterFile) : (entry.beforeDownload || entry.before);
     el('download').download = number===0?('nahled-pred-'+entry.id+'.jpg'):entry.filename;
     el('download').hidden = false;
+    el('preview-download').hidden = !entry.previewDownload;
     el('access').hidden = true;
     el('gallery-nav').hidden = el('workspace').hidden = false;
     selectionMode(false);
@@ -590,7 +597,9 @@ async function start() {
     if (!await showSlide(entry)) throw Error();
     if (search.get('porovnat') === '1' && canCompare()) compareView(true);
     el('delivery').hidden=false;
+    el('light-offer').hidden = false;
     loadClientLinks().catch(() => {});
+    loadFilm().catch(() => {});
     await loadNotes();
     window.addEventListener('focus', refresh);
     document.addEventListener('visibilitychange', refresh);
@@ -599,6 +608,40 @@ async function start() {
     el('access').textContent = 'Galerii se nepodařilo otevřít. Zkontrolujte celý odkaz a zkuste stránku znovu načíst.';
   }
 }
+async function loadFilm() {
+  const file = await photo('client-links-film.bin');
+  const film = await (await fetch(file)).json();
+  const watch = new URL(film.watch);
+  const embed = new URL(film.embed);
+  if (watch.origin !== 'https://vimeo.com' || embed.origin !== 'https://player.vimeo.com') return;
+  el('film-download').href = watch.href;
+  el('film-card').hidden = false;
+  const viewer = el('film-view');
+  const play = el('film-play');
+  const preview = el('film-preview');
+  function toggleFilm() {
+    const opening = viewer.hidden;
+    if (opening) {
+      const frame = document.createElement('iframe');
+      embed.searchParams.set('autoplay', '1');
+      embed.searchParams.set('dnt', '1');
+      frame.src = embed.href;
+      frame.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
+      frame.allowFullscreen = true;
+      frame.title = 'Film o rodinném domě Hatě 99';
+      viewer.replaceChildren(frame);
+    } else { viewer.replaceChildren(); }
+    viewer.hidden = !opening;
+    play.textContent = opening ? 'Zavřít přehrávač' : 'Přehrát film';
+    play.setAttribute('aria-expanded', String(opening));
+    preview.setAttribute('aria-expanded', String(opening));
+    preview.setAttribute('aria-label', play.textContent);
+    if (opening) viewer.scrollIntoView({block:'nearest'});
+  }
+  play.onclick = preview.onclick = toggleFilm;
+  el('film-poster').src = await photo(film.poster);
+}
+
 async function loadClientLinks() {
   const blobUrl = await photo('client-links-v1.bin');
   const links = await (await fetch(blobUrl)).json();
@@ -634,10 +677,10 @@ async function loadClientLinks() {
 function startFile(url,name) {const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove()}
 async function prepareStreaming(key) {
  if(!navigator.serviceWorker)throw Error();
- await navigator.serviceWorker.register('./archive-worker.mjs',{type:'module',scope:'./'});
+ await navigator.serviceWorker.register('./archive-worker.mjs?v=5',{type:'module',scope:'./'});
  const reg=await navigator.serviceWorker.ready;
  if(!navigator.serviceWorker.controller)await new Promise((ok,fail)=>{const t=setTimeout(fail,4000);navigator.serviceWorker.addEventListener('controllerchange',()=>{clearTimeout(t);ok()},{once:true})});
- return new Promise((ok,fail)=>{const ch=new MessageChannel(),timer=setTimeout(fail,8000);ch.port1.onmessage=e=>{clearTimeout(timer);ch.port1.close();e.data.url?ok(e.data):fail()};reg.active.postMessage({type:'prepare-zip',key},[ch.port2])});
+ return new Promise((ok,fail)=>{const ch=new MessageChannel(),timer=setTimeout(fail,8000);ch.port1.onmessage=e=>{clearTimeout(timer);ch.port1.close();e.data.url && e.data.name === 'Hate_99_fotografie_a_vizualizace.zip' ? ok(e.data) : fail()};reg.active.postMessage({type:'prepare-zip',key},[ch.port2])});
 }
 el('latest-archive').onclick=async()=>{
  const b=el('latest-archive'),msg=el('complete-status');if(b.disabled)return;b.disabled=true;msg.textContent='Připravuji stažení…';

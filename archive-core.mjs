@@ -6,7 +6,7 @@ async function clearFile(name,key) {
   const b=new Uint8Array(await response.arrayBuffer());
   return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12),additionalData:enc.encode(name)},key,b.subarray(12)));
 }
-export async function layout(key) {return JSON.parse(new TextDecoder().decode(await clearFile('complete-layout-v2.bin',key)))}
+export async function layout(key) {return JSON.parse(new TextDecoder().decode(await clearFile('complete-layout-film.bin',key)))}
 export function archiveStream(plan,key) {
   let index=0,stopped=false;
   return new ReadableStream({async pull(controller){

@@ -7,15 +7,23 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#faf9f7">
   <title>Fotografie · Schválení</title>
-  <link rel="stylesheet" href="galerie.css?v=4">
+  <link rel="stylesheet" href="galerie.css?v=5">
   <script src="config.js"></script>
-  <script src="galerie.js?v=4" type="module"></script>
+  <script src="galerie.js?v=5" type="module"></script>
 </head>
 <body>
   <header class="mast"><div class="wrap mast-inner"><img class="brand" src="dvorak.png" alt="Petr Dvořák – realitní makléř"><span class="mast-note">FD Studio &nbsp; / &nbsp; Klientská galerie</span></div></header>
   <main class="wrap">
-    <div class="title-row"><div><p class="location">Rodinný dům · Skuhrov pod Brdy</p><h1>Hatě 99</h1><p class="intro">Výběr fotografií ke schválení</p></div><p class="review-progress" id="progress" hidden></p></div>
+    <div class="title-row"><div><p class="location">Rodinný dům · Skuhrov pod Brdy</p><h1>Hatě 99</h1><p class="intro">Film, fotografie a vizualizace ke schválení</p></div><p class="review-progress" id="progress" hidden></p></div>
     <p id="access" role="status">Načítám fotografie…</p>
+    <section class="tour-card" id="film-card" aria-labelledby="film-title" hidden>
+      <div class="tour-heading">
+        <button id="film-preview" class="tour-preview" type="button" aria-label="Přehrát film o domě" aria-controls="film-view" aria-expanded="false"><img id="film-poster" alt=""><span aria-hidden="true">▶</span></button>
+        <div class="tour-description"><p class="eyebrow">Realitní film · 1 min 57 s</p><h2 id="film-title">Rodinný dům Hatě 99</h2><button id="film-play" class="tour-start" type="button" aria-controls="film-view" aria-expanded="false">Přehrát film</button></div>
+        <div class="film-download"><a id="film-download" class="tour-open" target="_blank" rel="noopener noreferrer">Stáhnout film na Vimeu ↗</a><p>Pod videem zvolte Stáhnout (Download) a vyberte rozlišení.</p></div>
+      </div>
+      <div id="film-view" class="tour-view" hidden></div>
+    </section>
     <section class="tour-card" id="tour-card" aria-labelledby="tour-title" hidden>
       <div class="tour-heading">
         <button id="tour-preview" class="tour-preview" type="button" aria-label="Spustit virtuální prohlídku domu" aria-controls="tour-view" aria-expanded="false"><img id="tour-thumb" alt="Náhled 3D prohlídky domu Hatě 99"><span aria-hidden="true">▶</span></button>
@@ -24,9 +32,9 @@
       </div>
       <div id="tour-view" class="tour-view" hidden></div>
     </section>
-    <div class="delivery" id="delivery" hidden><div><p class="eyebrow">Aktuální fotografie · 11. prosince</p><p>Jasnější zimní světlo, upravené výhledy z oken a opravený chodníček u domu.</p></div><button type="button" class="bundle-download" id="latest-archive">Stáhnout kompletní fotosadu · V2 ↓</button><span id="complete-status" role="status"></span><details id="old-transfer" hidden><summary>Předchozí verze z 10. prosince</summary><a hidden id="full-transfer" class="tour-open" target="_blank" rel="noopener noreferrer">Původní balík V1 na MyAirBridge ↗</a></details></div>
+    <div class="delivery" id="delivery" hidden><div><p class="eyebrow">Aktuální fotografie · 11. prosince</p><p>Kompletní ZIP obsahuje i pět vizualizací a dronový zákres pozemku.</p></div><button type="button" class="bundle-download" id="latest-archive">Stáhnout fotky, grafiku a vizualizace ↓</button><span id="complete-status" role="status"></span><details id="old-transfer" hidden><summary>Předchozí verze z 10. prosince</summary><a hidden id="full-transfer" class="tour-open" target="_blank" rel="noopener noreferrer">Původní balík V1 na MyAirBridge ↗</a></details></div>
     <nav class="gallery-nav" id="gallery-nav" aria-label="Fotografie" hidden>
-      <div class="section-switch" role="group" aria-label="Sekce galerie"><button type="button" class="section-tab" data-section="sreality">Výběr pro Sreality <b>30</b></button><button type="button" class="section-tab" data-section="dalsi">Další fotografie <b>32</b></button><button type="button" class="section-tab" data-section="grafika">Grafika <b>4</b></button></div>
+      <div class="section-switch" role="group" aria-label="Sekce galerie"><button type="button" class="section-tab" data-section="sreality">Výběr pro Sreality <b>30</b></button><button type="button" class="section-tab" data-section="dalsi">Další fotografie <b>32</b></button><button type="button" class="section-tab" data-section="grafika">Grafika <b>5</b></button><button type="button" class="section-tab" data-section="vizualizace">Vizualizace <b>5</b></button></div>
       <div class="section-info"><p id="section-info"></p><button id="gridtoggle" aria-pressed="false" type="button">Zobrazit mřížku</button></div><div class="thumbnails" id="thumbnails"></div>
     </nav>
     <div class="layout" id="workspace" hidden>
@@ -41,7 +49,7 @@
           <button type="button" id="pick" hidden aria-label="Vybrat bod na fotografii"></button>
           <div id="markers" class="markers" aria-hidden="true"></div>
         </div>
-        <div class="caption"><button id="compare" type="button" class="text-action" hidden>Porovnat před a po</button><p id="compare-help"></p><label id="version-box"><span id="version"></span><select id="versions" aria-label="Zobrazit verzi" hidden></select></label><button id="master" class="text-action" type="button" hidden>Plné rozlišení ↓</button><a id="download" class="download" hidden>Stáhnout JPG <span aria-hidden="true">↓</span></a></div>
+        <div class="caption"><button id="compare" type="button" class="text-action" hidden>Porovnat před a po</button><p id="compare-help"></p><label id="version-box"><span id="version"></span><select id="versions" aria-label="Zobrazit verzi" hidden></select></label><button id="master" class="text-action" type="button" hidden>Plné rozlišení ↓</button><button id="preview-download" class="text-action" type="button" hidden>Stáhnout náhled ↓</button><a id="download" class="download" hidden>Stáhnout JPG <span aria-hidden="true">↓</span></a></div>
       </section>
       <aside>
         <h2>Schválení a připomínky</h2>
@@ -58,5 +66,10 @@
       </aside>
       <section id="batch" class="batch"><div><p class="eyebrow">Výběr pro Sreality</p><h2>30 fotografií do inzerátu</h2><p>JPG jsou očíslované v pořadí galerie. První snímek je titulní.</p></div><div class="batch-actions"><button type="button" id="zip">Stáhnout 30 JPG v ZIPu ↓</button><button type="button" id="accept-set">Schválit celý výběr</button></div><p id="batch-status" role="status" aria-live="polite"></p></section>
     </div>
+    <section id="light-offer" class="light-offer" aria-labelledby="light-title" hidden>
+      <div><h2 id="light-title">Slunečné světlo ve videu i na fotografiích</h2>
+      <p>Na přání doladíme světlo v celém filmu a na 30 vybraných fotografiích. Cena za celý balíček je <strong>2 900 Kč bez DPH</strong>.</p></div>
+      <a class="tour-start" href="https://frantisekdron.cz/natocime-i-za-sediva/" target="_blank" rel="noopener noreferrer">Porovnat světlo před a po ↗</a>
+    </section>
   </main>
 </body></html>
