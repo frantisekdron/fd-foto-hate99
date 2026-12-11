@@ -11,12 +11,19 @@
       "masterName": "02_P1196394.jpg",
       "compare": true,
       "before": "394-pred.bin",
-      "thumbnail": "394-mini.bin",
+      "thumbnail": "394-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "394-v1.bin",
           "download": "394-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "394-v2.bin",
+          "download": "394-v2.bin",
+          "before": "394-v1.bin",
+          "master": "394-master-v2.bin"
         }
       ]
     },
@@ -68,12 +75,19 @@
       "masterName": "20_DJI_20261202112351_0514_D.jpg",
       "compare": true,
       "before": "514-pred.bin",
-      "thumbnail": "514-mini.bin",
+      "thumbnail": "514-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "514-v1.bin",
           "download": "514-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "514-v2.bin",
+          "download": "514-v2.bin",
+          "before": "514-v1.bin",
+          "master": "514-master-v2.bin"
         }
       ]
     },
@@ -163,12 +177,19 @@
       "masterName": "P1196309.jpg",
       "compare": false,
       "before": "309-v1.bin",
-      "thumbnail": "309-mini.bin",
+      "thumbnail": "309-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "309-v1.bin",
           "download": "309-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "309-v2.bin",
+          "download": "309-v2.bin",
+          "before": "309-v1.bin",
+          "master": "309-master-v2.bin"
         }
       ]
     },
@@ -201,12 +222,19 @@
       "masterName": "P1196233.jpg",
       "compare": false,
       "before": "233-v1.bin",
-      "thumbnail": "233-mini.bin",
+      "thumbnail": "233-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "233-v1.bin",
           "download": "233-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "233-v2.bin",
+          "download": "233-v2.bin",
+          "before": "233-v1.bin",
+          "master": "233-master-v2.bin"
         }
       ]
     },
@@ -315,12 +343,19 @@
       "masterName": "P1196189.jpg",
       "compare": false,
       "before": "189-v1.bin",
-      "thumbnail": "189-mini.bin",
+      "thumbnail": "189-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "189-v1.bin",
           "download": "189-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "189-v2.bin",
+          "download": "189-v2.bin",
+          "before": "189-v1.bin",
+          "master": "189-master-v2.bin"
         }
       ]
     },
@@ -372,12 +407,19 @@
       "masterName": "03_P1196374.jpg",
       "compare": true,
       "before": "374-pred.bin",
-      "thumbnail": "374-mini.bin",
+      "thumbnail": "374-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "374-v1.bin",
           "download": "374-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "374-v2.bin",
+          "download": "374-v2.bin",
+          "before": "374-v1.bin",
+          "master": "374-master-v2.bin"
         }
       ]
     },
@@ -391,12 +433,19 @@
       "masterName": "05_P1196389.jpg",
       "compare": true,
       "before": "389-pred.bin",
-      "thumbnail": "389-mini.bin",
+      "thumbnail": "389-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "389-v1.bin",
           "download": "389-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "389-v2.bin",
+          "download": "389-v2.bin",
+          "before": "389-v1.bin",
+          "master": "389-master-v2.bin"
         }
       ]
     },
@@ -410,12 +459,19 @@
       "masterName": "15_P1196386.jpg",
       "compare": true,
       "before": "386-pred.bin",
-      "thumbnail": "386-mini.bin",
+      "thumbnail": "386-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "386-v1.bin",
           "download": "386-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "386-v2.bin",
+          "download": "386-v2.bin",
+          "before": "386-v1.bin",
+          "master": "386-master-v2.bin"
         }
       ]
     },
@@ -429,12 +485,19 @@
       "masterName": "07_P1196364.jpg",
       "compare": true,
       "before": "364-pred.bin",
-      "thumbnail": "364-mini.bin",
+      "thumbnail": "364-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "364-v1.bin",
           "download": "364-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "364-v2.bin",
+          "download": "364-v2.bin",
+          "before": "364-v1.bin",
+          "master": "364-master-v2.bin"
         }
       ]
     },
@@ -448,12 +511,19 @@
       "masterName": "06_P1196381.jpg",
       "compare": true,
       "before": "381-pred.bin",
-      "thumbnail": "381-mini.bin",
+      "thumbnail": "381-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "381-v1.bin",
           "download": "381-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "381-v2.bin",
+          "download": "381-v2.bin",
+          "before": "381-v1.bin",
+          "master": "381-master-v2.bin"
         }
       ]
     },
@@ -467,12 +537,19 @@
       "masterName": "16_P1196419.jpg",
       "compare": true,
       "before": "419-pred.bin",
-      "thumbnail": "419-mini.bin",
+      "thumbnail": "419-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "419-v1.bin",
           "download": "419-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "419-v2.bin",
+          "download": "419-v2.bin",
+          "before": "419-v1.bin",
+          "master": "419-master-v2.bin"
         }
       ]
     },
@@ -486,12 +563,19 @@
       "masterName": "19_P1196404.jpg",
       "compare": true,
       "before": "404-pred.bin",
-      "thumbnail": "404-mini.bin",
+      "thumbnail": "404-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "404-v1.bin",
           "download": "404-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "404-v2.bin",
+          "download": "404-v2.bin",
+          "before": "404-v1.bin",
+          "master": "404-master-v2.bin"
         }
       ]
     },
@@ -505,12 +589,19 @@
       "masterName": "08_P1196409.jpg",
       "compare": true,
       "before": "409-pred.bin",
-      "thumbnail": "409-mini.bin",
+      "thumbnail": "409-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "409-v1.bin",
           "download": "409-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "409-v2.bin",
+          "download": "409-v2.bin",
+          "before": "409-v1.bin",
+          "master": "409-master-v2.bin"
         }
       ]
     },
@@ -562,12 +653,19 @@
       "masterName": "04_DJI_20261202112737_0520_D.jpg",
       "compare": true,
       "before": "520-pred.bin",
-      "thumbnail": "520-mini.bin",
+      "thumbnail": "520-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "520-v1.bin",
           "download": "520-v1.bin"
+        },
+        {
+          "revision": 2,
+          "image": "520-v2.bin",
+          "download": "520-v2.bin",
+          "before": "520-v1.bin",
+          "master": "520-master-v2.bin"
         }
       ]
     },
@@ -581,12 +679,19 @@
       "masterName": "P1196134.jpg",
       "compare": false,
       "before": "134-v1.bin",
-      "thumbnail": "134-mini.bin",
+      "thumbnail": "134-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "134-v1.bin",
           "download": "134-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "134-v2.bin",
+          "download": "134-master-v2.bin",
+          "before": "134-v1.bin",
+          "master": null
         }
       ]
     },
@@ -600,12 +705,19 @@
       "masterName": "P1196150.jpg",
       "compare": false,
       "before": "150-v1.bin",
-      "thumbnail": "150-mini.bin",
+      "thumbnail": "150-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "150-v1.bin",
           "download": "150-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "150-v2.bin",
+          "download": "150-master-v2.bin",
+          "before": "150-v1.bin",
+          "master": null
         }
       ]
     },
@@ -619,12 +731,19 @@
       "masterName": "P1196157.jpg",
       "compare": false,
       "before": "157-v1.bin",
-      "thumbnail": "157-mini.bin",
+      "thumbnail": "157-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "157-v1.bin",
           "download": "157-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "157-v2.bin",
+          "download": "157-master-v2.bin",
+          "before": "157-v1.bin",
+          "master": null
         }
       ]
     },
@@ -714,12 +833,19 @@
       "masterName": "P1196223.jpg",
       "compare": false,
       "before": "223-v1.bin",
-      "thumbnail": "223-mini.bin",
+      "thumbnail": "223-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "223-v1.bin",
           "download": "223-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "223-v2.bin",
+          "download": "223-master-v2.bin",
+          "before": "223-v1.bin",
+          "master": null
         }
       ]
     },
@@ -733,12 +859,19 @@
       "masterName": "P1196245.jpg",
       "compare": false,
       "before": "245-v1.bin",
-      "thumbnail": "245-mini.bin",
+      "thumbnail": "245-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "245-v1.bin",
           "download": "245-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "245-v2.bin",
+          "download": "245-master-v2.bin",
+          "before": "245-v1.bin",
+          "master": null
         }
       ]
     },
@@ -961,12 +1094,19 @@
       "masterName": "01_DJI_20261202112207_0510_D.jpg",
       "compare": true,
       "before": "510-pred.bin",
-      "thumbnail": "510-mini.bin",
+      "thumbnail": "510-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "510-v1.bin",
           "download": "510-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "510-v2.bin",
+          "download": "510-master-v2.bin",
+          "before": "510-v1.bin",
+          "master": null
         }
       ]
     },
@@ -999,12 +1139,19 @@
       "masterName": "12_P1196414.jpg",
       "compare": true,
       "before": "414-pred.bin",
-      "thumbnail": "414-mini.bin",
+      "thumbnail": "414-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "414-v1.bin",
           "download": "414-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "414-v2.bin",
+          "download": "414-master-v2.bin",
+          "before": "414-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1018,12 +1165,19 @@
       "masterName": "13_P1196359.jpg",
       "compare": true,
       "before": "359-pred.bin",
-      "thumbnail": "359-mini.bin",
+      "thumbnail": "359-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "359-v1.bin",
           "download": "359-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "359-v2.bin",
+          "download": "359-master-v2.bin",
+          "before": "359-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1037,12 +1191,19 @@
       "masterName": "14_P1196369.jpg",
       "compare": true,
       "before": "369-pred.bin",
-      "thumbnail": "369-mini.bin",
+      "thumbnail": "369-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "369-v1.bin",
           "download": "369-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "369-v2.bin",
+          "download": "369-master-v2.bin",
+          "before": "369-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1056,12 +1217,19 @@
       "masterName": "17_P1196354.jpg",
       "compare": true,
       "before": "354-pred.bin",
-      "thumbnail": "354-mini.bin",
+      "thumbnail": "354-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "354-v1.bin",
           "download": "354-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "354-v2.bin",
+          "download": "354-master-v2.bin",
+          "before": "354-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1075,12 +1243,19 @@
       "masterName": "18_P1196399.jpg",
       "compare": true,
       "before": "399-pred.bin",
-      "thumbnail": "399-mini.bin",
+      "thumbnail": "399-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "399-v1.bin",
           "download": "399-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "399-v2.bin",
+          "download": "399-master-v2.bin",
+          "before": "399-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1094,12 +1269,19 @@
       "masterName": "21_DJI_20261202112336_0512_D.jpg",
       "compare": true,
       "before": "512-pred.bin",
-      "thumbnail": "512-mini.bin",
+      "thumbnail": "512-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "512-v1.bin",
           "download": "512-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "512-v2.bin",
+          "download": "512-master-v2.bin",
+          "before": "512-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1113,12 +1295,19 @@
       "masterName": "22_DJI_20261202112343_0513_D.jpg",
       "compare": true,
       "before": "513-pred.bin",
-      "thumbnail": "513-mini.bin",
+      "thumbnail": "513-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "513-v1.bin",
           "download": "513-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "513-v2.bin",
+          "download": "513-master-v2.bin",
+          "before": "513-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1132,12 +1321,19 @@
       "masterName": "23_DJI_20261202112122_0507_D.jpg",
       "compare": true,
       "before": "507-pred.bin",
-      "thumbnail": "507-mini.bin",
+      "thumbnail": "507-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "507-v1.bin",
           "download": "507-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "507-v2.bin",
+          "download": "507-master-v2.bin",
+          "before": "507-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1151,12 +1347,19 @@
       "masterName": "24_DJI_20261202112614_0517_D.jpg",
       "compare": true,
       "before": "517-pred.bin",
-      "thumbnail": "517-mini.bin",
+      "thumbnail": "517-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "517-v1.bin",
           "download": "517-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "517-v2.bin",
+          "download": "517-master-v2.bin",
+          "before": "517-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1170,12 +1373,19 @@
       "masterName": "25_DJI_20261202112932_0526_D.jpg",
       "compare": true,
       "before": "526-pred.bin",
-      "thumbnail": "526-mini.bin",
+      "thumbnail": "526-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "526-v1.bin",
           "download": "526-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "526-v2.bin",
+          "download": "526-master-v2.bin",
+          "before": "526-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1189,12 +1399,19 @@
       "masterName": "520_Pozemek.jpg",
       "compare": false,
       "before": "520-zakres-v1.bin",
-      "thumbnail": "520-zakres-mini.bin",
+      "thumbnail": "520-zakres-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "520-zakres-v1.bin",
           "download": "520-zakres-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "520-zakres-v2.bin",
+          "download": "520-zakres-master-v2.bin",
+          "before": "520-zakres-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1227,12 +1444,19 @@
       "masterName": "510_Oznaceni_domu.jpg",
       "compare": false,
       "before": "510-pin-v1.bin",
-      "thumbnail": "510-pin-mini.bin",
+      "thumbnail": "510-pin-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "510-pin-v1.bin",
           "download": "510-pin-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "510-pin-v2.bin",
+          "download": "510-pin-master-v2.bin",
+          "before": "510-pin-v1.bin",
+          "master": null
         }
       ]
     },
@@ -1246,12 +1470,19 @@
       "masterName": "510_Pinterest.jpg",
       "compare": false,
       "before": "pinterest-v1.bin",
-      "thumbnail": "pinterest-mini.bin",
+      "thumbnail": "pinterest-mini-v2.bin",
       "versions": [
         {
           "revision": 1,
           "image": "pinterest-v1.bin",
           "download": "pinterest-plne.bin"
+        },
+        {
+          "revision": 2,
+          "image": "pinterest-v2.bin",
+          "download": "pinterest-master-v2.bin",
+          "before": "pinterest-v1.bin",
+          "master": null
         }
       ]
     }

@@ -7,9 +7,9 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#faf9f7">
   <title>Fotografie · Schválení</title>
-  <link rel="stylesheet" href="galerie.css?v=3">
+  <link rel="stylesheet" href="galerie.css?v=4">
   <script src="config.js"></script>
-  <script src="galerie.js?v=3" type="module"></script>
+  <script src="galerie.js?v=4" type="module"></script>
 </head>
 <body>
   <header class="mast"><div class="wrap mast-inner"><img class="brand" src="dvorak.png" alt="Petr Dvořák – realitní makléř"><span class="mast-note">FD Studio &nbsp; / &nbsp; Klientská galerie</span></div></header>
@@ -24,7 +24,7 @@
       </div>
       <div id="tour-view" class="tour-view" hidden></div>
     </section>
-    <a hidden id="full-transfer" class="tour-open transfer" target="_blank" rel="noopener noreferrer">Stáhnout kompletní fotosadu z MyAirBridge ↗</a>
+    <div class="delivery" id="delivery" hidden><div><p class="eyebrow">Aktuální fotografie · 11. prosince</p><p>Jasnější zimní světlo, upravené výhledy z oken a opravený chodníček u domu.</p></div><button type="button" class="bundle-download" id="latest-archive">Stáhnout kompletní fotosadu · V2 ↓</button><span id="complete-status" role="status"></span><details id="old-transfer" hidden><summary>Předchozí verze z 10. prosince</summary><a hidden id="full-transfer" class="tour-open" target="_blank" rel="noopener noreferrer">Původní balík V1 na MyAirBridge ↗</a></details></div>
     <nav class="gallery-nav" id="gallery-nav" aria-label="Fotografie" hidden>
       <div class="section-switch" role="group" aria-label="Sekce galerie"><button type="button" class="section-tab" data-section="sreality">Výběr pro Sreality <b>30</b></button><button type="button" class="section-tab" data-section="dalsi">Další fotografie <b>32</b></button><button type="button" class="section-tab" data-section="grafika">Grafika <b>4</b></button></div>
       <div class="section-info"><p id="section-info"></p><button id="gridtoggle" aria-pressed="false" type="button">Zobrazit mřížku</button></div><div class="thumbnails" id="thumbnails"></div>

@@ -1,3 +1,4 @@
+import {layout,archiveStream} from './archive-core.mjs';
 const el = id => document.getElementById(id);
 const config = window.galleryConfig;
 const api = config.api;
@@ -19,7 +20,8 @@ let records = [], notesReady = false, notesError = false, notesRequest = 0, refr
 let drafts = {};
 
 const latest = entry => entry.versions.at(-1)?.revision ?? 0;
-const versionName = number => number === 0 ? 'Originál' : 'Verze ' + number;
+const versionName = number => number === 0 ? 'Před první úpravou' : 'Verze ' + number;
+const canCompare=()=>active && (version>=2 || (active.compare && version===1));
 const slideKey = (id, number) => id + '@' + number;
 const b64 = bytes => btoa(String.fromCharCode(...bytes)).replaceAll('+', '-').replaceAll('/', '_').replace(/=+$/, '');
 const approved = (id, number) => records.some(note => note.photo === id && note.revision === number && note.state === 'approved');
@@ -63,13 +65,13 @@ function split(value) {
 }
 
 function compareView(enabled) {
-  comparing=Boolean(enabled && active?.compare && version!==0);
-  el('compare').hidden= !active?.compare || version===0;
-  el('compare').textContent=comparing?'Zavřít porovnání':'Porovnat před a po';
+  comparing=Boolean(enabled && canCompare());
+  el('compare').hidden= !canCompare();
+  el('compare').textContent=comparing?'Zavřít porovnání':version>=2?'Porovnat V1 a V2':'Porovnat před a po';
   el('compare').setAttribute('aria-pressed',String(comparing));
   el('before').hidden=el('split').hidden=el('divider').hidden=!comparing;
   el('compare-help').textContent=comparing?'Posuňte dělicí čáru.':version===0?'Náhled před úpravou.':active.section==='sreality'?'JPG pro inzerát · 1440 × 1080':'';
-  split(comparing?50:0);
+  el('leftTag').textContent=version>=2?'V1':'Před';el('rightTag').textContent=version>=2?'V2':'Po';split(comparing?50:0);
 }
 el('compare').onclick=()=>compareView(!comparing);
 function relative(event) {
@@ -394,8 +396,8 @@ el('form').addEventListener('submit', async event => {
 for(const tab of document.querySelectorAll('.section-tab')) tab.onclick=()=>{const group=tab.dataset.section;const entry=manifest.photos.find(x=>x.id===priorByGroup[group])||manifest.photos.find(x=>x.section===group);showSlide(entry)};
 el('gridtoggle').onclick=()=>{const open=el('thumbnails').classList.toggle('grid');el('gridtoggle').textContent=open?'Zobrazit pás náhledů':'Zobrazit mřížku';el('gridtoggle').setAttribute('aria-pressed',String(open));};
 async function saveFile(file,name) {const a=document.createElement('a');a.href=await photo(file);a.download=name;document.body.append(a);a.click();a.remove()}
-el('master').onclick=async()=>{try{await saveFile(active.master,active.masterName)}catch{message('Plné JPG se nepodařilo stáhnout.',true)}};
-el('zip').onclick=async()=>{const b=el('zip');b.disabled=true;el('batch-status').textContent='Připravuji ZIP…';try{await saveFile('sreality-30.zip.bin','Hate_99_Sreality_30.zip');el('batch-status').textContent='Stahování ZIPu bylo zahájeno.'}catch{el('batch-status').textContent='ZIP se nepodařilo stáhnout. Zkuste to znovu.'}finally{b.disabled=false}};
+el('master').onclick=async()=>{try{await saveFile(active.versions.find(v=>v.revision===version)?.master || active.master,active.masterName)}catch{message('Plné JPG se nepodařilo stáhnout.',true)}};
+el('zip').onclick=async()=>{const b=el('zip');b.disabled=true;el('batch-status').textContent='Připravuji ZIP…';try{await saveFile('sreality-30-v2.zip.bin','Hate_99_Sreality_30_V2.zip');el('batch-status').textContent='Stahování ZIPu bylo zahájeno.'}catch{el('batch-status').textContent='ZIP se nepodařilo stáhnout. Zkuste to znovu.'}finally{b.disabled=false}};
 el('accept-set').onclick=async()=>{
  if(!notesReady||sending||loading||!confirm('Schválit všech 30 fotografií ve výběru pro Sreality? Další fotografie a grafika zůstanou beze změny.'))return;
  sending=true;syncControls();el('batch-status').textContent='Ukládám schválení…';
@@ -468,7 +470,8 @@ async function showSlide(selection, number) {
   syncControls();
   el('figure').setAttribute('aria-busy', 'true');
   try {
-    const before = await photo(entry.before);
+    const selectedVersion=entry.versions.find(v=>v.revision===number);
+    const before = await photo(selectedVersion?.before || entry.before);
     const afterFile = entry.versions.find(v => v.revision === number)?.image;
     if (number !== 0 && !afterFile) throw Error();
     const after = afterFile ? await photo(afterFile) : before;
@@ -499,7 +502,8 @@ async function showSlide(selection, number) {
     el('gallery-nav').hidden = el('workspace').hidden = false;
     selectionMode(false);
     compareView(false);
-    el('master').hidden=!entry.master || number===0;
+    el('master').hidden=!(selectedVersion?.master || entry.master) || number===0;
+    el('version-box').hidden=entry.versions.length<2;
     markActive();
     setVersions();
     renderPointDrafts();
@@ -581,8 +585,11 @@ async function start() {
         link.remove();
       } catch { message('JPG se nepodařilo stáhnout. Zkuste to znovu.', true); }
     });
-    const entry = manifest.photos.find(photo => photo.id === manifest.defaultPhoto);
+    const search = new URLSearchParams(location.search);
+    const entry = manifest.photos.find(photo => photo.id === search.get('foto')) || manifest.photos.find(photo => photo.id === manifest.defaultPhoto);
     if (!await showSlide(entry)) throw Error();
+    if (search.get('porovnat') === '1' && canCompare()) compareView(true);
+    el('delivery').hidden=false;
     loadClientLinks().catch(() => {});
     await loadNotes();
     window.addEventListener('focus', refresh);
@@ -600,7 +607,7 @@ async function loadClientLinks() {
   el('tour-link').href = tour.href;
   if (links.transfer) {
     const link = new URL(links.transfer);
-    if (link.protocol === 'https:') { el('full-transfer').href = link.href; el('full-transfer').hidden = false; }
+    if (link.protocol === 'https:') { el('full-transfer').href = link.href; el('full-transfer').hidden = false; el('old-transfer').hidden=false; }
   }
   const viewer = el('tour-view'), start = el('tour-start'), preview = el('tour-preview');
   function toggle() {
@@ -624,4 +631,20 @@ async function loadClientLinks() {
   el('tour-card').hidden = false;
   el('tour-thumb').src = await photo(links.thumb);
 }
+function startFile(url,name) {const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove()}
+async function prepareStreaming(key) {
+ if(!navigator.serviceWorker)throw Error();
+ await navigator.serviceWorker.register('./archive-worker.mjs',{type:'module',scope:'./'});
+ const reg=await navigator.serviceWorker.ready;
+ if(!navigator.serviceWorker.controller)await new Promise((ok,fail)=>{const t=setTimeout(fail,4000);navigator.serviceWorker.addEventListener('controllerchange',()=>{clearTimeout(t);ok()},{once:true})});
+ return new Promise((ok,fail)=>{const ch=new MessageChannel(),timer=setTimeout(fail,8000);ch.port1.onmessage=e=>{clearTimeout(timer);ch.port1.close();e.data.url?ok(e.data):fail()};reg.active.postMessage({type:'prepare-zip',key},[ch.port2])});
+}
+el('latest-archive').onclick=async()=>{
+ const b=el('latest-archive'),msg=el('complete-status');if(b.disabled)return;b.disabled=true;msg.textContent='Připravuji stažení…';
+ try{let download;try{download=await Promise.race([prepareStreaming(mediaKey),new Promise((_,no)=>setTimeout(no,14000))])}catch{
+   const p=await layout(mediaKey);msg.textContent='Připravuji celý ZIP. Nechte galerii otevřenou.';
+   const blob=await new Response(archiveStream(p,mediaKey)).blob();if(blob.size!==p.size)throw Error();
+   download={name:p.name,url:URL.createObjectURL(blob)};setTimeout(()=>URL.revokeObjectURL(download.url),180000);
+ }if(download.url.startsWith('blob:'))startFile(download.url,download.name);else{const frame=document.createElement('iframe');frame.hidden=true;frame.title='Stažení kompletní fotosady';frame.src=download.url;document.body.append(frame);setTimeout(()=>frame.remove(),1800000)}msg.textContent='Stahování bylo zahájeno.'}catch{msg.textContent='Stažení se nepodařilo zahájit. Zkuste to prosím znovu.'}finally{b.disabled=false}
+};
 start();
