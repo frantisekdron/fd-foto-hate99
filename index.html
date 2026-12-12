@@ -7,9 +7,9 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#faf9f7">
   <title>Fotografie · Schválení</title>
-  <link rel="stylesheet" href="galerie.css?v=6">
+  <link rel="stylesheet" href="galerie.css?v=7">
   <script src="config.js"></script>
-  <script src="galerie.js?v=6" type="module"></script>
+  <script src="galerie.js?v=7" type="module"></script>
 </head>
 <body>
   <header class="mast"><div class="wrap mast-inner"><img class="brand" src="dvorak.png" alt="Petr Dvořák – realitní makléř"><span class="mast-note">FD Studio &nbsp; / &nbsp; Klientská galerie</span></div></header>
@@ -31,6 +31,14 @@
         <a id="tour-link" class="tour-open" target="_blank" rel="noopener noreferrer">Otevřít v nové kartě ↗</a>
       </div>
       <div id="tour-view" class="tour-view" hidden></div>
+    </section>
+    <section class="tour-card" id="plans-card" aria-labelledby="plans-title" hidden>
+      <div class="tour-heading">
+        <button id="plans-preview" class="tour-preview plans-preview" type="button" aria-label="Zobrazit půdorysy" aria-controls="plans-view" aria-expanded="false"><img id="plans-thumb" alt="Náhled půdorysu přízemí"><span aria-hidden="true">⤢</span></button>
+        <div class="tour-description"><p class="eyebrow">Půdorysy · 2 podlaží</p><h2 id="plans-title">Přízemí a podkroví</h2><button id="plans-open" class="tour-start" type="button" aria-controls="plans-view" aria-expanded="false">Zobrazit půdorysy</button></div>
+        <div class="film-download plans-download"><button type="button" class="tour-open" id="plans-pdf">Stáhnout PDF s výměrami ↓</button><button type="button" class="tour-open" id="plans-pdf-plain">PDF bez výměr ↓</button><p id="plans-status" role="status"></p></div>
+      </div>
+      <div id="plans-view" class="plans-view" hidden></div>
     </section>
     <div class="delivery" id="delivery" hidden><div><p class="eyebrow">Aktuální fotografie · 11. prosince</p><p>Kompletní ZIP obsahuje i pět vizualizací a dronový zákres pozemku.</p></div><button type="button" class="bundle-download" id="latest-archive">Stáhnout fotky, grafiku a vizualizace ↓</button><span id="complete-status" role="status"></span><details id="old-transfer" hidden><summary>Předchozí verze z 10. prosince</summary><a hidden id="full-transfer" class="tour-open" target="_blank" rel="noopener noreferrer">Původní balík V1 na MyAirBridge ↗</a></details></div>
     <nav class="gallery-nav" id="gallery-nav" aria-label="Fotografie" hidden>

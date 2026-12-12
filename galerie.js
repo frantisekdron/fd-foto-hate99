@@ -39,7 +39,7 @@ async function photo(file) {
       if (!response.ok) throw Error('Soubor se nepodařilo načíst.');
       const bytes = new Uint8Array(await response.arrayBuffer());
       const clear = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.subarray(0, 12), additionalData: encoder.encode(file) }, mediaKey, bytes.subarray(12));
-      return URL.createObjectURL(new Blob([clear], { type: file.endsWith('.zip.bin') ? 'application/zip' : file.startsWith('client-links-') ? 'application/json' : 'image/jpeg' }));
+      return URL.createObjectURL(new Blob([clear], { type: file.endsWith('.zip.bin') ? 'application/zip' : file.endsWith('.pdf.bin') ? 'application/pdf' : file.startsWith('client-links-') ? 'application/json' : 'image/jpeg' }));
     })();
     cache.set(file, request);
     request.catch(() => cache.delete(file));
@@ -600,6 +600,7 @@ async function start() {
     el('light-offer').hidden = false;
     loadClientLinks().catch(() => {});
     loadFilm().catch(() => {});
+    loadPlans().catch(() => {});
     await loadNotes();
     window.addEventListener('focus', refresh);
     document.addEventListener('visibilitychange', refresh);
@@ -621,6 +622,42 @@ lightPlay.addEventListener('click', async () => {
 });
 lightDemo.addEventListener('play', () => { lightPlay.hidden = true; });
 lightDemo.addEventListener('ended', () => { lightPlay.hidden = false; });
+
+async function loadPlans() {
+  const plans = await (await fetch(await photo('client-links-pudorysy.bin'))).json();
+  const card = el('plans-card'), view = el('plans-view'), open = el('plans-open'), preview = el('plans-preview'), status = el('plans-status');
+  const get = async (file, name) => {
+    status.textContent = '';
+    try { await saveFile(file, name); } catch { status.textContent = 'Stažení se nepodařilo. Zkuste to znovu.'; }
+  };
+  el('plans-pdf').onclick = () => get(plans.pdf, plans.pdfName);
+  el('plans-pdf-plain').onclick = () => get(plans.pdfPlain, plans.pdfPlainName);
+  let built = false;
+  async function build() {
+    if (built) return; built = true;
+    for (const floor of plans.floors) {
+      const fig = document.createElement('figure'), img = document.createElement('img'), cap = document.createElement('figcaption');
+      img.alt = 'Půdorys – ' + floor.title; img.loading = 'lazy';
+      img.onclick = async () => window.open(await photo(floor.web), '_blank', 'noopener');
+      const title = document.createElement('b'); title.textContent = floor.title;
+      const a = document.createElement('button'); a.type = 'button'; a.textContent = 'JPG s výměrami ↓'; a.onclick = () => get(floor.jpg, floor.jpgName);
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = 'JPG bez výměr ↓'; b.onclick = () => get(floor.jpgPlain, floor.jpgPlainName);
+      cap.append(title, a, b); fig.append(img, cap); view.append(fig);
+      img.src = await photo(floor.web);
+    }
+  }
+  async function toggle() {
+    const opening = view.hidden;
+    if (opening) await build();
+    view.hidden = !opening;
+    open.textContent = opening ? 'Skrýt půdorysy' : 'Zobrazit půdorysy';
+    open.setAttribute('aria-expanded', String(opening)); preview.setAttribute('aria-expanded', String(opening));
+    if (opening) view.scrollIntoView({block: 'nearest'});
+  }
+  open.onclick = preview.onclick = toggle;
+  el('plans-thumb').src = await photo(plans.thumb);
+  card.hidden = false;
+}
 
 async function loadFilm() {
   const file = await photo('client-links-film.bin');
